@@ -1,5 +1,8 @@
 # CK42X WakeUp
 
+> gold on black. sting once.
+
+
 CK42X WakeUp is a Flipper Zero external app (`.fap`) that turns the device into a small alarm-clock utility with saved alarm slots and hardware-native alert options.
 
 ## Features

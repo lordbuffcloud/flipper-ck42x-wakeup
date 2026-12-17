@@ -1,3 +1,8 @@
+/* ⬡ CK42X · ck42x.com
+ * ck42x_moonphase_alarm: Flipper Zero moonphase alarm clock app
+ * gold on black. sting once.
+ */
+
 #include <furi.h>
 #include <furi_hal.h>
 #include <gui/gui.h>
